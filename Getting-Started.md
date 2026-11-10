@@ -19,7 +19,7 @@ Before starting, ensure you have the following installed:
 
 ```
 FOREWORK/
-├── Backend/               # Express + Node.js API server
+├── Backend/               # Express 5 + Node.js API server
 │   ├── ats/               # ATS Resume Predictor engine (parser, extraction, matching, scoring)
 │   ├── config/            # Database & Cloudinary configurations
 │   ├── controllers/       # Route controllers (user, job, company, application, ats)
@@ -28,7 +28,7 @@ FOREWORK/
 │   ├── routes/            # Express route definitions
 │   ├── utils/             # Encryption, scheduler, email helpers
 │   └── tests/             # Vitest backend integration & controller tests
-├── Frontend/              # React 18 + Vite SPA client
+├── Frontend/              # React 18 / 19 + Vite 8 SPA client
 │   ├── public/            # Manifest, icons, service worker (sw.js)
 │   ├── src/
 │   │   ├── components/    # UI components (shadcn, admin, shared, lite, ats)
@@ -145,11 +145,11 @@ ForeWork comes pre-configured with role-based test users:
 ForeWork maintains 100% passing test suites across both layers:
 
 ```bash
-# Run backend test suite (152 tests across 10 suites)
+# Run backend test suite (152 tests across 11 suites)
 cd Backend
 npm test
 
-# Run frontend test suite (139 tests across 20 suites)
+# Run frontend test suite (143 tests across 22 suites)
 cd Frontend
 npm test
 
@@ -157,4 +157,4 @@ npm test
 npm run build
 ```
 
-> **Total**: 291 tests (152 backend + 139 frontend) all passing.
+> **Total**: 295 tests (152 backend + 143 frontend) all passing.
